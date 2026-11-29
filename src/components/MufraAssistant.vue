@@ -18,6 +18,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeOnEscape))
 
 const answer = (value) => {
   const text = value.toLowerCase()
+  if (text.includes('mufra') || text.includes('kamu siapa') || text.includes('siapa kamu') || text.includes('perkenalkan')) return 'Saya Asisten Mufra, asisten virtual di portfolio Muhamad Fadhlurrahman. Saya membantu menjawab pertanyaan tentang proyek, teknologi, sertifikat, CV, dan kontak.'
   if (text.includes('proyek')) return 'Ada beberapa proyek web dan mobile, termasuk Nadi, RT Management System, TMII CMS, Livora, dan MyResep. Lihat halaman Proyek untuk detailnya.'
   if (text.includes('teknologi') || text.includes('skill')) return 'Teknologi yang digunakan mencakup React, Vue, Laravel, PHP, TypeScript, JavaScript, Flutter, dan database SQL.'
   if (text.includes('sertifikat')) return 'Portfolio ini memuat 25 sertifikat dalam kategori Web, Programming, Data, Systems, Networking, dan Experience.'
