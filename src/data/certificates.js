@@ -1,16 +1,16 @@
 // Certificates rendered on Home (featured) and Certificates page.
 // Tuple format: [title, issuer, year, image, group, imageAlt]
 export const certificates = [
+  ['Belajar Membuat Aplikasi Web dengan React', 'Dicoding', '2026', '/assets/react_dicoding.png', 'Web', 'Sertifikat Dicoding kelas React atas nama Muhamad Fadhlurrahman'],
+  ['Belajar Membuat Front-End Web untuk Pemula', 'Dicoding', '2026', '/assets/frontend_dicoding.png', 'Web', 'Sertifikat Dicoding kelas Front-End untuk Pemula'],
+  ['Belajar Pemrograman Dasar dengan Java', 'Dicoding', '2026', '/assets/java_dicoding.png', 'Programming', 'Sertifikat Dicoding kelas dasar pemrograman Java'],
+  ['Sertifikat Course JavaScript', 'Dicoding', '2026', '/assets/cert-javascript.png', 'Programming', 'Sertifikat Dicoding kelas Belajar Dasar Pemrograman JavaScript'],
+  ['Sertifikat Web Developer', 'Dicoding', '2026', '/assets/cert-web-developer.png', 'Web', 'Sertifikat Dicoding kelas Belajar Membuat Aplikasi Web'],
   ['Full-Stack Development - Nasional', 'Digitalent Komdigi', '2026', '/assets/cert-fullstack.png', 'Web', 'Sertifikat Digitalent Komdigi Full-Stack Development Nasional'],
   ['Front-End & Back-End Development - Nasional', 'Digitalent Komdigi', '2026', '/assets/cert-frontend-backend.png', 'Web', 'Sertifikat Digitalent Komdigi Front-End & Back-End Development Nasional'],
   ['Intermediate Assistant Web Developer - Nasional', 'Digitalent Komdigi', '2026', '/assets/cert-assistant-web-developer.png', 'Web', 'Sertifikat Digitalent Komdigi Intermediate Assistant Web Developer Nasional'],
-  ['Belajar Membuat Aplikasi Web dengan React', 'Dicoding', '2026', '/assets/react_dicoding.png', 'Web', 'Sertifikat Dicoding kelas React atas nama Muhamad Fadhlurrahman'],
-  ['Belajar Membuat Front-End Web untuk Pemula', 'Dicoding', '2026', '/assets/frontend_dicoding.png', 'Web', 'Sertifikat Dicoding kelas Front-End untuk Pemula'],
-  ['Sertifikat Web Developer', 'Codepolitan', '2026', '/assets/cert-web-developer.png', 'Web', 'Sertifikat Course Web Developer dari Codepolitan'],
-  ['Belajar Pemrograman Dasar dengan Java', 'Dicoding', '2026', '/assets/java_dicoding.png', 'Programming', 'Sertifikat Dicoding kelas dasar pemrograman Java'],
   ['Pemrograman Dart Dasar', 'ID-Networkers', '2026', '/assets/dart_idn.png', 'Programming', 'Sertifikat ID-Networkers kelas pemrograman Dart'],
   ['Programming Fundamental - Nasional', 'Digitalent Komdigi', '2026', '/assets/cert-programming-fundamental.png', 'Programming', 'Sertifikat Digitalent Komdigi Programming Fundamental Nasional'],
-  ['Sertifikat Course JavaScript', 'Codepolitan', '2026', '/assets/cert-javascript.png', 'Programming', 'Sertifikat Course JavaScript dari Codepolitan'],
   ['Associate Data Scientist + Python - Nasional', 'Digitalent Komdigi', '2026', '/assets/cert-associate-data-scientist.png', 'Data', 'Sertifikat Digitalent Komdigi Associate Data Scientist dan Python Nasional'],
   ['Data Scientist Supervisor - Nasional', 'Digitalent Komdigi', '2026', '/assets/cert-data-scientist-supervisor.png', 'Data', 'Sertifikat Digitalent Komdigi Data Scientist Supervisor Nasional'],
   ['Study Case Bootcamp Machine Learning & AI for Beginner', 'DQLab', '2026', '/assets/ai_machine_learning.png', 'Data', 'Sertifikat DQLab Study Case Bootcamp Machine Learning & AI for Beginner atas nama Muhamad Fadhlurrahman'],
