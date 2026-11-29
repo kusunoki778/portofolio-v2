@@ -211,8 +211,6 @@ a {
 
 .profile-editor { background: #282e3b; }
 .profile-code { color: #d6deeb; }
-.code-line { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); }
-.code-number { color: #64748b; user-select: none; }
 .code-keyword { color: #c792ea; }
 .code-property { color: #82aaff; }
 .code-string { color: #addb67; }
