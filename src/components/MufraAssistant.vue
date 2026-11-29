@@ -1,5 +1,5 @@
 <script setup>
-import { nextTick, ref } from 'vue'
+import { nextTick, onMounted, onUnmounted, ref } from 'vue'
 
 const open = ref(false)
 const question = ref('')
@@ -8,6 +8,13 @@ const messages = ref([
 ])
 const typing = ref(false)
 const suggestions = ['Proyek apa yang pernah dibuat?', 'Teknologi apa yang dikuasai?', 'Bagaimana cara menghubungi?']
+
+const closeOnEscape = (event) => {
+  if (event.key === 'Escape') open.value = false
+}
+
+onMounted(() => window.addEventListener('keydown', closeOnEscape))
+onUnmounted(() => window.removeEventListener('keydown', closeOnEscape))
 
 const answer = (value) => {
   const text = value.toLowerCase()
