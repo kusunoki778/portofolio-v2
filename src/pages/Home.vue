@@ -28,13 +28,45 @@ const roles = [
 const currentRoleIndex = ref(0)
 const currentRole = ref(roles[0])
 const isChangingRole = ref(false)
+const name = 'Muhamad Fadhlurrahman.'
+const displayedName = ref('')
 let roleTimer = null
+let nameTimer = null
 
 onMounted(() => {
   // Hanya jalankan animasi pergantian jika user tidak mengaktifkan prefers-reduced-motion
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    displayedName.value = name
     return
   }
+
+  let cursor = 0
+  let deleting = false
+  const tickName = () => {
+    if (!deleting && cursor < name.length) {
+      cursor += 1
+      displayedName.value = name.slice(0, cursor)
+      nameTimer = setTimeout(tickName, 105)
+      return
+    }
+
+    if (!deleting) {
+      deleting = true
+      nameTimer = setTimeout(tickName, 2600)
+      return
+    }
+
+    if (cursor > 0) {
+      cursor -= 1
+      displayedName.value = name.slice(0, cursor)
+      nameTimer = setTimeout(tickName, 55)
+      return
+    }
+
+    deleting = false
+    nameTimer = setTimeout(tickName, 450)
+  }
+  tickName()
 
   roleTimer = setInterval(() => {
     isChangingRole.value = true
@@ -48,11 +80,12 @@ onMounted(() => {
 
 onUnmounted(() => {
   if (roleTimer) clearInterval(roleTimer)
+  if (nameTimer) clearTimeout(nameTimer)
 })
 
 const stats = [
   ['10', 'Proyek terdokumentasi'],
-  ['16', 'Sertifikat'],
+   ['25', 'Sertifikat'],
   ['02', 'Pengalaman kerja'],
   ['3.60', 'IPK akademik'],
 ]
@@ -71,7 +104,7 @@ const stats = [
       </p>
 
       <h1 class="mt-7 max-w-[24ch] text-[clamp(2.1rem,4.8vw,4rem)] font-bold leading-[1.05] tracking-[-0.03em] text-[var(--text-primary)]">
-        Halo, saya<br /><span class="text-[var(--text-faint)]">Muhamad Fadhlurrahman.</span>
+         Halo, saya<br /><span class="text-[var(--text-faint)]" aria-label="Muhamad Fadhlurrahman">{{ displayedName }}</span><span class="sr-only">Muhamad Fadhlurrahman.</span>
       </h1>
 
       <div class="mt-8 grid gap-10 pb-16 md:grid-cols-[1.05fr_.95fr] md:items-start md:gap-14 md:pb-24">
