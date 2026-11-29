@@ -172,6 +172,43 @@ a {
 .intro-enter-active, .intro-leave-active { transition: opacity 0.3s ease; }
 .intro-enter-from, .intro-leave-to { opacity: 0; }
 
+.mufra-robot {
+  position: relative;
+  display: grid;
+  width: 2.5rem;
+  height: 2.25rem;
+  place-items: center;
+  border: 2px solid var(--text-primary);
+  border-radius: 0.7rem;
+  background: var(--surface-card);
+}
+
+.mufra-antenna {
+  position: absolute;
+  top: -0.45rem;
+  left: 50%;
+  width: 2px;
+  height: 0.45rem;
+  background: var(--text-primary);
+  transform: translateX(-50%);
+}
+
+.mufra-antenna::before {
+  position: absolute;
+  top: -0.2rem;
+  left: 50%;
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: #eab308;
+  content: '';
+  transform: translateX(-50%);
+}
+
+.mufra-face { display: flex; gap: 0.5rem; }
+.mufra-face i { width: 0.35rem; height: 0.35rem; border-radius: 999px; background: var(--text-primary); }
+.mufra-launcher:hover .mufra-face i { background: #22c55e; }
+
 .profile-code { color: var(--text-muted); }
 .code-keyword { color: #8b5cf6; }
 .code-property { color: #2563eb; }

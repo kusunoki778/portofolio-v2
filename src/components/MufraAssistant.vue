@@ -62,6 +62,9 @@ const ask = async (value = question.value) => {
         <button type="submit" class="rounded-lg bg-[var(--text-primary)] px-3 py-2 text-sm font-bold text-[var(--surface)]" :disabled="typing">Kirim</button>
       </form>
     </section>
-    <button v-if="!open" type="button" class="rounded-full border border-[var(--line-strong)] bg-[var(--text-primary)] px-4 py-3 text-sm font-bold text-[var(--surface)] shadow-lg shadow-black/10" aria-label="Buka Asisten Mufra" @click="open = true">Asisten Mufra</button>
+    <button v-if="!open" type="button" class="mufra-launcher group flex items-center gap-3 rounded-2xl border border-[var(--line-strong)] bg-[var(--surface)] px-3 py-2.5 text-left shadow-lg shadow-black/10" aria-label="Buka Asisten Mufra" @click="open = true">
+      <span class="mufra-robot" aria-hidden="true"><span class="mufra-antenna" /><span class="mufra-face"><i /><i /></span></span>
+      <span><strong class="block text-sm text-[var(--text-primary)]">Asisten Mufra</strong><span class="block text-xs text-[var(--text-muted)]">Tanya tentang portfolio</span></span>
+    </button>
   </div>
 </template>
