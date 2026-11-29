@@ -72,7 +72,7 @@ const principles = [
           <ul class="mt-4 space-y-3 text-[0.9375rem] leading-7 text-[var(--text-muted)]">
             <li class="flex gap-3"><span aria-hidden="true" class="text-[var(--text-primary)]">→</span>Menyelesaikan studi D4 sambil mengerjakan proyek akademik dan pribadi.</li>
             <li class="flex gap-3"><span aria-hidden="true" class="text-[var(--text-primary)]">→</span>Mencari magang pengembangan perangkat lunak atau pengembang web.</li>
-            <li class="flex gap-3"><span aria-hidden="true" class="text-[var(--text-primary)]">→</span>Memperdalam pengujian, struktur data, dan penerapan aplikasi.</li>
+            <li class="flex gap-3"><span aria-hidden="true" class="text-[var(--text-primary)]">→</span>Saya sedang memperdalam pengujian perangkat lunak, struktur data dan algoritma, keamanan aplikasi, serta cara menerapkan aplikasi yang andal dan mudah digunakan.</li>
           </ul>
         </div>
       </div>
