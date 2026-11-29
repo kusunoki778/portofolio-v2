@@ -44,7 +44,7 @@ const ask = async (value = question.value) => {
   <div class="fixed bottom-4 right-4 z-40 sm:bottom-6 sm:right-6">
     <section v-if="open" class="mb-3 flex w-[min(360px,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border border-[var(--line-strong)] bg-[var(--surface)] shadow-xl shadow-black/10" aria-label="Asisten Mufra">
       <header class="flex items-center justify-between border-b border-[var(--line)] px-4 py-3">
-        <div><strong class="block text-sm">Asisten Mufra</strong><span class="text-xs text-[var(--text-muted)]">Tentang portfolio</span></div>
+        <div><strong class="block text-sm">Asisten Mufra</strong><span class="text-xs text-[var(--text-muted)]">Siap membantu</span></div>
         <button type="button" class="rounded-md px-2 py-1 text-lg leading-none text-[var(--text-muted)] hover:text-[var(--text-primary)]" aria-label="Tutup Asisten Mufra" @click="open = false">×</button>
       </header>
       <div class="max-h-80 space-y-3 overflow-y-auto p-3" aria-live="polite">
