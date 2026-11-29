@@ -163,7 +163,7 @@ const stats = [
   peran: "Mahasiswa Rekayasa Perangkat Lunak",
   teknologi: ["Laravel", "PHP", "React", "JavaScript"],
   alat: ["OWASP ZAP", "Postman", "Figma"],
-  sedangDipelajari: "application security & agentic ai",
+  sedangDipelajari: "application security & AI automation",
   sedangMencari: "software development internship"
 };</code></pre>
           <div class="mt-5 flex flex-wrap gap-2">
