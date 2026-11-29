@@ -158,17 +158,14 @@ const stats = [
 
         <div class="min-w-0 max-w-full rounded-[1.5rem] border border-[var(--line)] bg-[var(--surface-card)] p-6 md:p-7">
           <p class="font-mono text-[0.75rem] uppercase tracking-[0.16em] text-[var(--text-faint)]">what I'm learning</p>
-          <pre class="mt-4 max-w-full whitespace-pre-wrap break-words font-mono text-[0.75rem] leading-6 text-[var(--text-muted)] sm:text-[0.8125rem] sm:leading-7"><code>const profil = {
-  nama: "Muhamad Fadhlurrahman",
-  peran: "Mahasiswa Rekayasa Perangkat Lunak",
-  teknologi: ["Laravel", "PHP", "React", "JavaScript"],
-  alat: ["OWASP ZAP", "Postman", "Figma"],
-  sedangDipelajari: "application security & AI automation",
-  sedangMencari: "software development internship"
-};</code></pre>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span v-for="tech in ['PHP', 'JavaScript', 'Laravel', 'React', 'MySQL', 'PostgreSQL', 'Oracle', 'Tailwind', 'TypeScript', 'OWASP ZAP']" :key="tech" class="rounded-full border border-[var(--line)] px-3 py-1 font-mono text-[0.75rem] text-[var(--text-muted)]">{{ tech }}</span>
-          </div>
+          <pre class="profile-code mt-4 max-w-full whitespace-pre-wrap break-words font-mono text-[0.75rem] leading-6 sm:text-[0.8125rem] sm:leading-7"><code><span class="code-keyword">const</span> <span class="code-property">profil</span> <span class="code-punctuation">=</span> <span class="code-punctuation">{</span>
+  <span class="code-property">nama</span><span class="code-punctuation">:</span> <span class="code-string">"Muhamad Fadhlurrahman"</span><span class="code-punctuation">,</span>
+  <span class="code-property">peran</span><span class="code-punctuation">:</span> <span class="code-string">"Mahasiswa Rekayasa Perangkat Lunak"</span><span class="code-punctuation">,</span>
+  <span class="code-property">teknologi</span><span class="code-punctuation">:</span> <span class="code-punctuation">[</span><span class="code-string">"Laravel"</span><span class="code-punctuation">,</span> <span class="code-string">"PHP"</span><span class="code-punctuation">,</span> <span class="code-string">"React"</span><span class="code-punctuation">,</span> <span class="code-string">"JavaScript"</span><span class="code-punctuation">]</span><span class="code-punctuation">,</span>
+  <span class="code-property">alat</span><span class="code-punctuation">:</span> <span class="code-punctuation">[</span><span class="code-string">"Postman"</span><span class="code-punctuation">,</span> <span class="code-string">"Figma"</span><span class="code-punctuation">]</span><span class="code-punctuation">,</span>
+  <span class="code-property">sedangDipelajari</span><span class="code-punctuation">:</span> <span class="code-string">"application security &amp; AI automation"</span><span class="code-punctuation">,</span>
+  <span class="code-property">sedangMencari</span><span class="code-punctuation">:</span> <span class="code-string">"software development internship"</span>
+<span class="code-punctuation">}</span><span class="code-punctuation">;</span></code></pre>
         </div>
       </div>
     </section>

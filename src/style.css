@@ -150,6 +150,39 @@ a {
   animation-play-state: paused;
 }
 
+.tech-icon-typescript { color: #3178c6; }
+.tech-icon-javascript { color: #d6a600; }
+.tech-icon-vuejs { color: #42b883; }
+.tech-icon-nuxtjs { color: #00dc82; }
+.tech-icon-react { color: #149eca; }
+.tech-icon-nextjs { color: var(--text-primary); }
+.tech-icon-tailwind-css { color: #06b6d4; }
+.tech-icon-php { color: #777bb4; }
+.tech-icon-laravel { color: #ff2d20; }
+.tech-icon-flutter { color: #02569b; }
+.tech-icon-dart { color: #0175c2; }
+.tech-icon-postgresql { color: #336791; }
+.tech-icon-mysql { color: #00758f; }
+.tech-icon-python { color: #3776ab; }
+.tech-icon-java { color: #e76f00; }
+.tech-icon-git { color: #f05032; }
+.tech-icon-linux { color: var(--text-primary); }
+.tech-icon-figma { color: #f24e1e; }
+
+.intro-enter-active, .intro-leave-active { transition: opacity 0.3s ease; }
+.intro-enter-from, .intro-leave-to { opacity: 0; }
+
+.profile-code { color: var(--text-muted); }
+.code-keyword { color: #8b5cf6; }
+.code-property { color: #2563eb; }
+.code-string { color: #15803d; }
+.code-punctuation { color: #b45309; }
+
+html[data-theme="dark"] .code-keyword { color: #c4b5fd; }
+html[data-theme="dark"] .code-property { color: #93c5fd; }
+html[data-theme="dark"] .code-string { color: #86efac; }
+html[data-theme="dark"] .code-punctuation { color: #fcd34d; }
+
 /* Status dot: hard on/off blink so "terbuka untuk magang" reads as live. */
 @keyframes status-blink {
   0%,

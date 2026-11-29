@@ -27,8 +27,8 @@ const technologies = [
     <div class="tech-marquee flex w-max gap-8 whitespace-nowrap">
       <div v-for="copy in 2" :key="copy" class="flex items-center gap-8" :aria-hidden="copy === 2 ? 'true' : undefined">
         <template v-for="technology in technologies" :key="`${copy}-${technology[0]}`">
-          <span class="flex items-center gap-2.5 text-[0.9375rem] font-semibold text-[var(--text-muted)]">
-            <i :class="[technology[1], 'text-xl text-[var(--text-primary)]']" aria-hidden="true" />
+           <span class="flex items-center gap-2.5 text-[0.9375rem] font-semibold text-[var(--text-muted)]">
+             <i :class="[technology[1], 'text-xl', `tech-icon-${technology[1].replace('devicon-', '').replace('-plain', '').replace('-original', '')}`]" aria-hidden="true" />
             {{ technology[0] }}
           </span>
           <span class="text-[var(--text-faint)]" aria-hidden="true">✦</span>
