@@ -7,7 +7,6 @@ const messages = ref([
   { from: 'mufra', text: 'Halo, saya Asisten Mufra. Ada yang bisa dibantu?' },
 ])
 const typing = ref(false)
-const suggestions = ['Proyek apa yang pernah dibuat?', 'Teknologi apa yang dikuasai?', 'Bagaimana cara menghubungi?']
 
 const closeOnEscape = (event) => {
   if (event.key === 'Escape') open.value = false
@@ -53,9 +52,6 @@ const ask = async (value = question.value) => {
           <p class="max-w-[85%] rounded-xl px-3 py-2 text-sm leading-6" :class="message.from === 'user' ? 'bg-[var(--text-primary)] text-[var(--surface)]' : 'bg-[var(--surface-card)] text-[var(--text-primary)]'">{{ message.text }}</p>
         </div>
         <p v-if="typing" class="w-fit rounded-xl bg-[var(--surface-card)] px-3 py-2 text-sm tracking-[0.25em] text-[var(--text-muted)]" aria-label="Mufra sedang mengetik">•••</p>
-      </div>
-      <div class="flex flex-wrap gap-1.5 px-3 pb-3">
-        <button v-for="suggestion in suggestions" :key="suggestion" type="button" class="rounded-full border border-[var(--line)] px-2.5 py-1 text-xs text-[var(--text-muted)] hover:border-[var(--text-primary)] hover:text-[var(--text-primary)]" @click="ask(suggestion)">{{ suggestion }}</button>
       </div>
       <form class="flex gap-2 border-t border-[var(--line)] p-3" @submit.prevent="ask()">
         <label class="sr-only" for="mufra-question">Pertanyaan untuk Mufra</label>
