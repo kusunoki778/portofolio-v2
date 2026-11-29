@@ -209,16 +209,14 @@ a {
 .mufra-face i { width: 0.35rem; height: 0.35rem; border-radius: 999px; background: var(--text-primary); }
 .mufra-launcher:hover .mufra-face i { background: #22c55e; }
 
-.profile-code { color: var(--text-muted); }
-.code-keyword { color: #8b5cf6; }
-.code-property { color: #2563eb; }
-.code-string { color: #15803d; }
-.code-punctuation { color: #b45309; }
-
-html[data-theme="dark"] .code-keyword { color: #c4b5fd; }
-html[data-theme="dark"] .code-property { color: #93c5fd; }
-html[data-theme="dark"] .code-string { color: #86efac; }
-html[data-theme="dark"] .code-punctuation { color: #fcd34d; }
+.profile-editor { background: #282e3b; }
+.profile-code { color: #d6deeb; }
+.code-line { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); }
+.code-number { color: #64748b; user-select: none; }
+.code-keyword { color: #c792ea; }
+.code-property { color: #82aaff; }
+.code-string { color: #addb67; }
+.code-punctuation { color: #ecc48d; }
 
 /* Status dot: hard on/off blink so "terbuka untuk magang" reads as live. */
 @keyframes status-blink {
