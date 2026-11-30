@@ -49,7 +49,8 @@ const ask = async (value = question.value) => {
         <button type="submit" class="rounded-lg bg-[var(--text-primary)] px-3 py-2 text-sm font-bold text-[var(--surface)]" :disabled="typing">Kirim</button>
       </form>
     </section>
-    <button v-if="!open" type="button" class="mufra-launcher group relative grid size-14 place-items-center rounded-full border border-[var(--line-strong)] bg-[var(--surface)] shadow-lg shadow-black/10" aria-label="Buka Asisten Mufra" title="Asisten Mufra" @click="open = true">
+    <button v-if="!open" type="button" class="mufra-launcher group relative grid size-14 place-items-center rounded-full border border-[var(--line-strong)] bg-[var(--surface)] shadow-lg shadow-black/10" aria-label="Buka Asisten Mufra" @click="open = true">
+      <span class="mufra-tip" aria-hidden="true">Asisten Mufra</span>
       <span class="mufra-robot" aria-hidden="true"><span class="mufra-antenna" /><span class="mufra-face"><i /><i /></span></span>
     </button>
   </div>

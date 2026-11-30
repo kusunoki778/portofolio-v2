@@ -172,6 +172,30 @@ a {
 .intro-enter-active, .intro-leave-active { transition: opacity 0.3s ease; }
 .intro-enter-from, .intro-leave-to { opacity: 0; }
 
+.mufra-tip {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.5rem;
+  background: var(--text-primary);
+  color: var(--surface);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(0.25rem);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.mufra-launcher:hover .mufra-tip,
+.mufra-launcher:focus-visible .mufra-tip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .mufra-robot {
   position: relative;
   display: grid;
