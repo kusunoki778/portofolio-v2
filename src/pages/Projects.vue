@@ -13,7 +13,7 @@ const filtered = computed(() =>
 
 <template>
   <div>
-    <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
+    <section v-reveal.stagger="90" class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <SectionLabel eyebrow="Proyek" />
       <h1 class="mt-6 max-w-[20ch] text-[clamp(2.4rem,6.4vw,4.6rem)] font-bold leading-[1] tracking-[-0.03em] text-[var(--text-primary)]">
         Koleksi proyek yang pernah saya kerjakan.
@@ -27,7 +27,7 @@ const filtered = computed(() =>
     </section>
 
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pb-16 pt-12 md:pb-24">
-      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori proyek">
+      <div v-reveal class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori proyek">
         <button
           v-for="tab in projectCategories"
           :key="tab"
@@ -50,7 +50,7 @@ const filtered = computed(() =>
         Menampilkan {{ filtered.length }} dari {{ projects.length }} proyek.
       </p>
 
-      <div class="mt-6 grid grid-cols-2 gap-3 sm:gap-6">
+      <div v-reveal.stagger="60" class="mt-6 grid grid-cols-2 gap-3 sm:gap-6">
         <ProjectCard v-for="project in filtered" :key="project.slug" :project="project" />
       </div>
     </section>

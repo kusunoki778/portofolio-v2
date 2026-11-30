@@ -27,7 +27,7 @@ const blocks = computed(() =>
 
 <template>
   <div>
-    <section v-if="project" class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
+    <section v-if="project" v-reveal.stagger="80" class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <RouterLink to="/projects" class="text-[0.875rem] font-bold text-[var(--text-muted)] transition hover:text-[var(--text-primary)]">
         ← Semua proyek
       </RouterLink>
@@ -91,7 +91,7 @@ const blocks = computed(() =>
 
     <section v-if="project" class="mx-auto w-[min(1180px,calc(100%-2rem))] py-16 md:py-24">
       <div class="grid gap-10 md:grid-cols-[.6fr_1.4fr] md:gap-16">
-        <div>
+        <div v-reveal>
           <h2 class="text-[0.8125rem] font-bold uppercase tracking-[0.16em] text-[var(--text-muted)]">Teknologi</h2>
           <ul class="mt-4 flex flex-wrap gap-2">
             <li v-for="tech in project.stack" :key="tech" class="rounded-full border border-[var(--line-strong)] px-3 py-1 font-mono text-[0.8125rem] text-[var(--text-primary)]">
@@ -99,7 +99,7 @@ const blocks = computed(() =>
             </li>
           </ul>
         </div>
-        <div class="space-y-10">
+        <div v-reveal.stagger="70" class="space-y-10">
           <div v-for="block in blocks" :key="block[0]">
             <h2 class="text-xl font-bold tracking-[-0.01em] text-[var(--text-primary)]">{{ block[0] }}</h2>
             <p class="mt-3 max-w-2xl text-[1rem] leading-8 text-[var(--text-muted)]">{{ block[1] }}</p>
@@ -119,7 +119,7 @@ const blocks = computed(() =>
     </section>
 
     <section v-if="project && others.length" class="mx-auto w-[min(1180px,calc(100%-2rem))] border-t border-[var(--line)] pb-16 pt-14 md:pb-24">
-      <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+      <div v-reveal class="mb-8 flex flex-wrap items-end justify-between gap-4">
         <h2 class="text-[clamp(1.5rem,3.2vw,2.25rem)] font-bold leading-tight tracking-[-0.02em] text-[var(--text-primary)]">
           Proyek lain
         </h2>
@@ -127,12 +127,12 @@ const blocks = computed(() =>
           Lihat semuanya ↗
         </RouterLink>
       </div>
-      <div class="grid grid-cols-2 gap-3 sm:gap-6">
+      <div v-reveal.stagger="60" class="grid grid-cols-2 gap-3 sm:gap-6">
         <ProjectCard v-for="item in others" :key="item.slug" :project="item" />
       </div>
     </section>
 
-    <section v-if="!project" class="mx-auto w-[min(1180px,calc(100%-2rem))] py-32 text-center md:py-44">
+    <section v-if="!project" v-reveal.stagger="90" class="mx-auto w-[min(1180px,calc(100%-2rem))] py-32 text-center md:py-44">
       <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold tracking-[-0.03em] text-[var(--text-primary)]">Proyek tidak ditemukan</h1>
       <p class="mx-auto mt-4 max-w-lg text-[1rem] leading-8 text-[var(--text-muted)]">
         Tautan yang kamu buka mungkin sudah berubah. Semua proyek yang masih aktif ada di halaman proyek.

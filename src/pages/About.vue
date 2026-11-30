@@ -14,7 +14,7 @@ const principles = [
 
 <template>
   <div>
-    <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
+    <section v-reveal.stagger="90" class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <SectionLabel eyebrow="Tentang saya" />
       <h1 class="mt-6 max-w-[22ch] text-[clamp(2.4rem,6.4vw,4.6rem)] font-bold leading-[1] tracking-[-0.03em] text-[var(--text-primary)]">
         Saya belajar dengan membuat proyek sampai bisa digunakan.
@@ -36,10 +36,10 @@ const principles = [
       </div>
     </section>
 
-    <TechMarquee />
+    <TechMarquee v-reveal />
 
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] border-b border-[var(--line)] py-16 md:py-24">
-      <div class="grid gap-10 md:grid-cols-[.7fr_1.3fr] md:gap-16">
+      <div v-reveal.stagger="90" class="grid gap-10 md:grid-cols-[.7fr_1.3fr] md:gap-16">
         <div>
           <SectionLabel eyebrow="Cara kerja" />
           <h2 class="mt-5 text-[clamp(1.75rem,3.6vw,2.6rem)] font-bold leading-[1.05] tracking-[-0.03em] text-[var(--text-primary)]">
@@ -56,7 +56,7 @@ const principles = [
     </section>
 
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] border-b border-[var(--line)] py-16 md:py-24">
-      <div class="grid gap-10 md:grid-cols-[.7fr_1.3fr] md:gap-16">
+      <div v-reveal.stagger="90" class="grid gap-10 md:grid-cols-[.7fr_1.3fr] md:gap-16">
         <div>
           <SectionLabel eyebrow="Perangkat yang saya gunakan" />
           <h2 class="mt-5 text-[clamp(1.75rem,3.6vw,2.6rem)] font-bold leading-[1.05] tracking-[-0.03em] text-[var(--text-primary)]">
@@ -72,7 +72,7 @@ const principles = [
       </div>
     </section>
 
-    <section class="mx-auto w-[min(1180px,calc(100%-2rem))] py-16 md:py-24">
+    <section v-reveal.stagger="90" class="mx-auto w-[min(1180px,calc(100%-2rem))] py-16 md:py-24">
       <SectionLabel eyebrow="Pengalaman dan pendidikan" />
       <h2 class="mt-5 text-[clamp(1.75rem,3.6vw,2.6rem)] font-bold leading-[1.05] tracking-[-0.03em] text-[var(--text-primary)]">
         Pendidikan dan pengalaman<br />yang membentuk cara saya bekerja.

@@ -5,7 +5,7 @@ import SiteFooter from '../components/SiteFooter.vue'
 
 <template>
   <div>
-    <section class="mx-auto flex w-[min(1180px,calc(100%-2rem))] flex-col items-start justify-center py-32 md:min-h-[70vh] md:py-44">
+    <section v-reveal.stagger="90" class="mx-auto flex w-[min(1180px,calc(100%-2rem))] flex-col items-start justify-center py-32 md:min-h-[70vh] md:py-44">
       <p class="font-mono text-[0.8125rem] uppercase tracking-[0.2em] text-[var(--text-muted)]">404</p>
       <h1 class="mt-4 max-w-[20ch] text-[clamp(2.2rem,5.6vw,4rem)] font-bold leading-[1.02] tracking-[-0.03em] text-[var(--text-primary)]">
         Halaman ini tidak ada.

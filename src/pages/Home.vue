@@ -96,6 +96,7 @@ const stats = [
     <!-- HERO -->
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <p
+        v-reveal="0"
         class="inline-flex max-w-full items-center gap-2 rounded-full border border-[var(--line-strong)] px-3 py-2 text-left text-[0.75rem] font-semibold leading-snug text-[var(--text-muted)] sm:px-4 sm:py-1.5 sm:text-[0.8125rem]"
         aria-label="Status ketersediaan"
       >
@@ -103,12 +104,12 @@ const stats = [
         <span>Terbuka untuk magang pengembangan perangkat lunak</span>
       </p>
 
-      <h1 class="mt-7 max-w-[24ch] text-[clamp(2.1rem,4.8vw,4rem)] font-bold leading-[1.05] tracking-[-0.03em] text-[var(--text-primary)]">
+      <h1 v-reveal="80" class="mt-7 max-w-[24ch] text-[clamp(2.1rem,4.8vw,4rem)] font-bold leading-[1.05] tracking-[-0.03em] text-[var(--text-primary)]">
          Halo, saya<br /><span class="text-[var(--text-faint)]" aria-label="Muhamad Fadhlurrahman">{{ displayedName }}</span><span class="sr-only">Muhamad Fadhlurrahman.</span>
       </h1>
 
       <div class="mt-8 grid gap-10 pb-16 md:grid-cols-[1.05fr_.95fr] md:items-start md:gap-14 md:pb-24">
-        <div class="min-w-0">
+        <div v-reveal="160" class="min-w-0">
           <p class="max-w-xl text-[1.0625rem] leading-8 text-[var(--text-muted)]">
             Saya seorang mahasiswa D4 Rekayasa Perangkat Lunak Politeknik Negeri Indramayu yang berbasis di Bekasi. Saya
             senang membangun aplikasi web dan mobile, mempelajari teknologi baru, serta membantu cara orang berinteraksi
@@ -156,7 +157,7 @@ const stats = [
           </ul>
         </div>
 
-        <div class="profile-editor min-w-0 max-w-full overflow-hidden rounded-[1.5rem] border border-[#3b4558] p-4 sm:p-6 md:p-7">
+        <div v-reveal="240" class="profile-editor min-w-0 max-w-full overflow-hidden rounded-[1.5rem] border border-[#3b4558] p-4 sm:p-6 md:p-7">
           <div class="mb-5 flex items-center gap-2" aria-hidden="true">
             <span class="size-3 rounded-full bg-[#ff5f57]" />
             <span class="size-3 rounded-full bg-[#febc2e]" />
@@ -177,7 +178,7 @@ const stats = [
 
     <!-- STATS -->
     <section class="border-y border-[var(--line)]">
-      <div class="mx-auto grid w-[min(1180px,calc(100%-2rem))] grid-cols-2 divide-[var(--line)] sm:grid-cols-4 sm:divide-x">
+      <div v-reveal.stagger="70" class="mx-auto grid w-[min(1180px,calc(100%-2rem))] grid-cols-2 divide-[var(--line)] sm:grid-cols-4 sm:divide-x">
         <div v-for="stat in stats" :key="stat[1]" class="px-1 py-7 sm:px-6">
           <p class="text-[2rem] font-bold leading-none tracking-[-0.02em] text-[var(--text-primary)]">{{ stat[0] }}</p>
           <p class="mt-2 text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">{{ stat[1] }}</p>
@@ -187,7 +188,7 @@ const stats = [
 
     <!-- SHORT VERSION -->
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] py-16 md:py-24">
-      <div class="grid gap-10 md:grid-cols-[.8fr_1.2fr] md:gap-16">
+      <div v-reveal.stagger="90" class="grid gap-10 md:grid-cols-[.8fr_1.2fr] md:gap-16">
         <div>
           <SectionLabel eyebrow="Tentang saya" />
           <h2 class="mt-5 text-[clamp(2rem,4.4vw,3.25rem)] font-bold leading-[1.02] tracking-[-0.03em] text-[var(--text-primary)]">
@@ -207,11 +208,11 @@ const stats = [
       </div>
     </section>
 
-    <TechMarquee />
+    <TechMarquee v-reveal />
 
     <!-- SELECTED WORK -->
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] py-16 md:py-24">
-      <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <div v-reveal class="mb-10 flex flex-wrap items-end justify-between gap-6">
         <div>
           <SectionLabel eyebrow="Proyek pilihan" />
           <h2 class="mt-5 text-[clamp(2rem,4.4vw,3.25rem)] font-bold leading-[1.02] tracking-[-0.03em] text-[var(--text-primary)]">
@@ -222,17 +223,17 @@ const stats = [
           Lihat semua proyek ↗
         </RouterLink>
       </div>
-      <div class="grid grid-cols-2 gap-3 sm:gap-6">
+      <div v-reveal.stagger="60" class="grid grid-cols-2 gap-3 sm:gap-6">
         <ProjectCard v-for="project in projects" :key="project.slug" :project="project" />
       </div>
-      <RouterLink to="/projects" class="mt-6 inline-block text-[0.9375rem] font-bold text-[var(--text-primary)] underline decoration-2 underline-offset-4 sm:hidden">
+      <RouterLink v-reveal to="/projects" class="mt-6 inline-block text-[0.9375rem] font-bold text-[var(--text-primary)] underline decoration-2 underline-offset-4 sm:hidden">
         Lihat semua proyek ↗
       </RouterLink>
     </section>
 
     <!-- CERTIFICATE STRIP -->
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pb-16 md:pb-24">
-      <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+      <div v-reveal class="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
           <SectionLabel eyebrow="Sertifikat pilihan" />
           <h2 class="mt-5 text-2xl font-bold leading-tight tracking-[-0.02em] text-[var(--text-primary)] md:text-[2rem]">
@@ -243,7 +244,7 @@ const stats = [
           Lihat semua sertifikat ↗
         </RouterLink>
       </div>
-      <ul class="grid grid-cols-2 gap-3 lg:grid-cols-3">
+      <ul v-reveal.stagger="50" class="grid grid-cols-2 gap-3 lg:grid-cols-3">
         <li
           v-for="certificate in featuredCertificates"
           :key="certificate.title"
@@ -256,18 +257,18 @@ const stats = [
           </span>
         </li>
       </ul>
-      <RouterLink to="/certificates" class="mt-6 inline-block text-[0.9375rem] font-bold text-[var(--text-primary)] underline decoration-2 underline-offset-4 sm:hidden">
+      <RouterLink v-reveal to="/certificates" class="mt-6 inline-block text-[0.9375rem] font-bold text-[var(--text-primary)] underline decoration-2 underline-offset-4 sm:hidden">
         Lihat semua sertifikat ↗
       </RouterLink>
     </section>
 
-    <div class="mx-auto w-[min(1180px,calc(100%-2rem))] pb-4">
+    <div v-reveal class="mx-auto w-[min(1180px,calc(100%-2rem))] pb-4">
       <GithubActivity />
     </div>
 
     <!-- CLOSING CTA -->
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] border-t border-[var(--line)] py-16 md:py-24">
-      <div class="grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+      <div v-reveal.stagger="90" class="grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
         <div>
           <SectionLabel eyebrow="Kolaborasi" />
           <h2 class="mt-5 max-w-[22ch] text-[clamp(2.2rem,5.4vw,4rem)] font-bold leading-[1.0] tracking-[-0.03em] text-[var(--text-primary)]">

@@ -22,7 +22,7 @@ const highlights = [
 
 <template>
   <div>
-    <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
+    <section v-reveal.stagger="80" class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <SectionLabel eyebrow="Curriculum Vitae" />
       <h1 class="mt-6 max-w-[24ch] text-[clamp(2.2rem,6vw,4.2rem)] font-bold leading-[1.02] tracking-[-0.03em] text-[var(--text-primary)]">
         CV Muhamad Fadhlurrahman.
@@ -52,7 +52,7 @@ const highlights = [
     </section>
 
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-10 md:pt-14">
-      <div class="flex flex-wrap items-end justify-between gap-3">
+      <div v-reveal class="flex flex-wrap items-end justify-between gap-3">
         <h2 class="font-mono text-[0.75rem] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
           Pratinjau CV
         </h2>
@@ -61,7 +61,7 @@ const highlights = [
         </p>
       </div>
 
-      <ol class="mt-5 space-y-4">
+      <ol v-reveal.stagger="80" class="mt-5 space-y-4">
         <li
           v-for="(page, index) in pages"
           :key="page.src"
@@ -79,13 +79,13 @@ const highlights = [
         </li>
       </ol>
 
-      <p class="mt-4 text-[0.875rem] leading-6 text-[var(--text-muted)]">
+      <p v-reveal="200" class="mt-4 text-[0.875rem] leading-6 text-[var(--text-muted)]">
         Gambar di atas adalah pratinjau CV. Teks yang bisa diseleksi ada di versi PDF — gunakan tombol unduh di atas.
       </p>
     </section>
 
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] py-16 md:py-24">
-      <div class="grid gap-6 rounded-[1.5rem] border border-[var(--line)] bg-[var(--surface-card)] p-6 sm:grid-cols-[1fr_auto] sm:items-center md:p-8">
+      <div v-reveal.stagger="90" class="grid gap-6 rounded-[1.5rem] border border-[var(--line)] bg-[var(--surface-card)] p-6 sm:grid-cols-[1fr_auto] sm:items-center md:p-8">
         <div>
           <h2 class="text-2xl font-bold leading-tight tracking-[-0.02em] text-[var(--text-primary)]">
             Butuh CV dalam format lain?

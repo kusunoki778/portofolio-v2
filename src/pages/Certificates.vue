@@ -15,7 +15,7 @@ const filtered = computed(() =>
 
 <template>
   <div>
-    <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
+    <section v-reveal.stagger="90" class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <SectionLabel eyebrow="Sertifikat" />
       <h1 class="mt-6 max-w-[20ch] text-[clamp(2.4rem,6.4vw,4.6rem)] font-bold leading-[1] tracking-[-0.03em] text-[var(--text-primary)]">
         Sertifikasi dan kursus yang telah saya selesaikan.
@@ -27,7 +27,7 @@ const filtered = computed(() =>
     </section>
 
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pb-16 pt-12 md:pb-24">
-      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori sertifikat">
+      <div v-reveal class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori sertifikat">
         <button
           v-for="group in certificateGroups"
           :key="group"
@@ -46,7 +46,7 @@ const filtered = computed(() =>
         </button>
       </div>
 
-      <ul class="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+      <ul v-reveal.stagger="50" class="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
         <li v-for="certificate in filtered" :key="certificate.title + certificate.issuer">
           <button
             type="button"

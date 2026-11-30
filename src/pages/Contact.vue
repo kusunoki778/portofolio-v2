@@ -32,7 +32,7 @@ const cvLink = links.find((link) => link.url)
   <div>
     <section class="mx-auto w-[min(1180px,calc(100%-2rem))] pt-28 md:pt-36">
       <div class="grid gap-12 pb-16 md:grid-cols-[1fr_.9fr] md:items-start md:gap-16 md:pb-24">
-        <div>
+        <div v-reveal.stagger="80">
           <SectionLabel eyebrow="Kontak" />
           <h1 class="mt-6 text-[clamp(2.4rem,6.4vw,4.6rem)] font-bold leading-[1] tracking-[-0.03em] text-[var(--text-primary)]">
             Mari terhubung<br /><span class="text-[var(--text-faint)]">dan berkolaborasi.</span>
@@ -50,7 +50,7 @@ const cvLink = links.find((link) => link.url)
         </div>
 
         <div>
-          <ul class="border-t border-[var(--line)]">
+          <ul v-reveal.stagger="70" class="border-t border-[var(--line)]">
             <li v-for="link in contactLinks" :key="link.label" class="border-b border-[var(--line)]">
               <a
                 :href="link.href"
@@ -80,7 +80,7 @@ const cvLink = links.find((link) => link.url)
             </li>
           </ul>
 
-          <p class="mt-6 flex items-center gap-2 text-[0.875rem] font-semibold text-[var(--text-muted)]">
+          <p v-reveal="260" class="mt-6 flex items-center gap-2 text-[0.875rem] font-semibold text-[var(--text-muted)]">
             <span class="status-dot size-2 shrink-0 rounded-full bg-[var(--text-primary)]" aria-hidden="true" />
             <span>Berbasis di Bekasi, Indonesia — terbuka untuk kerja jarak jauh maupun dari kantor</span>
           </p>

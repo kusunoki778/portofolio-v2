@@ -259,19 +259,23 @@ a {
   animation: status-blink 1.4s linear infinite;
 }
 
-@keyframes rise-in {
+@keyframes reveal-in {
   from {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
   }
 }
 
-.rise-in {
-  animation: rise-in 0.5s ease both;
+.reveal {
+  opacity: 0;
+}
+
+.reveal.is-visible {
+  animation: reveal-in 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) var(--reveal-delay, 0ms) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -291,5 +295,13 @@ a {
   .tech-marquee {
     animation: none;
     flex-wrap: wrap;
+  }
+
+  .reveal {
+    opacity: 1;
+  }
+
+  .reveal.is-visible {
+    animation: none;
   }
 }
