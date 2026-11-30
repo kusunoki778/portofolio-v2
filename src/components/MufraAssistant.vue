@@ -1,6 +1,6 @@
 <script setup>
 import { nextTick, onMounted, onUnmounted, ref } from 'vue'
-import { projects } from '../data/projects'
+import { answer } from '../data/mufra'
 
 const open = ref(false)
 const question = ref('')
@@ -9,32 +9,12 @@ const messages = ref([
 ])
 const typing = ref(false)
 
-const projectList = () => `Semua proyek yang terdata: ${projects.map((project) => project.title).join(', ')}.`
-
-const projectDetails = (project) => `${project.title} adalah ${project.type.toLowerCase()} (${project.year}). ${project.summary} Teknologi yang digunakan: ${project.stack.join(', ')}. Peran Muhamad: ${project.role}`
-
-const findProject = (text) => projects.find((project) => text.includes(project.title.toLowerCase()) || text.includes(project.slug.replaceAll('-', ' ')))
-
 const closeOnEscape = (event) => {
   if (event.key === 'Escape') open.value = false
 }
 
 onMounted(() => window.addEventListener('keydown', closeOnEscape))
 onUnmounted(() => window.removeEventListener('keydown', closeOnEscape))
-
-const answer = (value) => {
-  const text = value.toLowerCase()
-  if (text.includes('mufra') || text.includes('kamu siapa') || text.includes('siapa kamu') || text.includes('perkenalkan')) return 'Saya Asisten Mufra, asisten virtual di portfolio Muhamad Fadhlurrahman. Saya membantu menjawab pertanyaan tentang proyek, teknologi, sertifikat, CV, dan kontak.'
-  const project = findProject(text)
-  if (project) return projectDetails(project)
-  if (text.includes('proyek') && (text.includes('apa saja') || text.includes('daftar') || text.includes('pernah'))) return projectList()
-  if (text.includes('proyek')) return 'Ada beberapa proyek web dan mobile, termasuk Nadi, RT Management System, TMII CMS, Livora, dan MyResep. Lihat halaman Proyek untuk detailnya.'
-  if (text.includes('teknologi') || text.includes('skill')) return 'Teknologi yang digunakan mencakup React, Vue, Laravel, PHP, TypeScript, JavaScript, Flutter, dan database SQL.'
-  if (text.includes('sertifikat')) return 'Portfolio ini memuat 25 sertifikat dalam kategori Web, Programming, Data, Systems, Networking, dan Experience.'
-  if (text.includes('cv') || text.includes('resume')) return 'CV tersedia di halaman CV dan bisa dibaca langsung atau diunduh.'
-  if (text.includes('hubungi') || text.includes('kontak') || text.includes('email')) return 'Untuk informasi lebih lanjut, silakan hubungi Muhamad melalui email.'
-  return 'Saya belum menemukan informasi tersebut di portfolio. Untuk informasi lebih lanjut, silakan hubungi Muhamad melalui email.'
-}
 
 const ask = async (value = question.value) => {
   const text = value.trim()
