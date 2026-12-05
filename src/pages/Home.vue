@@ -85,7 +85,7 @@ onUnmounted(() => {
 
 const stats = [
   ['10', 'Proyek terdokumentasi'],
-   ['25', 'Sertifikat'],
+   ['24', 'Sertifikat'],
   ['02', 'Pengalaman kerja'],
   ['3.60', 'IPK akademik'],
 ]

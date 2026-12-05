@@ -21,7 +21,7 @@ const filtered = computed(() =>
         Sertifikasi dan kursus yang telah saya selesaikan.
       </h1>
       <p class="mt-8 max-w-2xl text-[1.0625rem] leading-8 text-[var(--text-muted)]">
-         Dua puluh lima sertifikat dari pengembangan web, pemrograman, data science, sistem operasi, jaringan, sampai praktik kerja
+         Dua puluh empat sertifikat dari pengembangan web, pemrograman, data science, sistem operasi, jaringan, sampai praktik kerja
         lapangan. Klik salah satu untuk melihat gambarnya lebih besar.
       </p>
     </section>
