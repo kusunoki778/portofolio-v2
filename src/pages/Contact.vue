@@ -17,6 +17,12 @@ const links = [
     note: 'Kode, riwayat commit, dan proyek yang sedang saya kerjakan.',
   },
   {
+    label: 'LinkedIn',
+    value: 'linkedin.com/in/muhamad-fadhlurrahman-620133412',
+    href: 'https://www.linkedin.com/in/muhamad-fadhlurrahman-620133412',
+    note: 'Profil profesional, pengalaman, dan koneksi karier.',
+  },
+  {
     label: 'Curriculum Vitae',
     url: '/cv',
     value: 'Lihat CV lengkap',
@@ -82,7 +88,7 @@ const cvLink = links.find((link) => link.url)
 
           <p v-reveal="260" class="mt-6 flex items-center gap-2 text-[0.875rem] font-semibold text-[var(--text-muted)]">
             <span class="status-dot size-2 shrink-0 rounded-full bg-[var(--text-primary)]" aria-hidden="true" />
-            <span>Berbasis di Bekasi, Indonesia — terbuka untuk kerja jarak jauh maupun dari kantor</span>
+            <span>Berbasis di Kawasan Industri MM2100, Cibitung, Bekasi — terbuka untuk kerja jarak jauh maupun dari kantor</span>
           </p>
         </div>
       </div>

@@ -1,9 +1,10 @@
 // Shared profile facts. About page and Asisten Mufra read from here.
 export const profile = {
   name: 'Muhamad Fadhlurrahman',
-  location: 'Bekasi, Indonesia',
+  location: 'Kawasan Industri MM2100, Cibitung, Bekasi',
   email: 'mfadhlurrahman361@gmail.com',
   github: 'https://github.com/kusunoki778',
+  linkedin: 'https://www.linkedin.com/in/muhamad-fadhlurrahman-620133412',
   headline: 'mahasiswa D4 Rekayasa Perangkat Lunak Politeknik Negeri Indramayu',
   focus:
     'pengujian perangkat lunak, struktur data dan algoritma, keamanan aplikasi, serta cara menerapkan aplikasi yang andal dan mudah digunakan',

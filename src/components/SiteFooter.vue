@@ -13,7 +13,9 @@ const year = new Date().getFullYear()
         <span aria-hidden="true" class="hidden text-[var(--text-faint)] sm:inline">·</span>
         <a href="https://github.com/kusunoki778" target="_blank" rel="noreferrer" class="transition hover:text-[var(--text-primary)]">GitHub</a>
         <span aria-hidden="true" class="hidden text-[var(--text-faint)] sm:inline">·</span>
-        <span>Bekasi, Indonesia</span>
+        <a href="https://www.linkedin.com/in/muhamad-fadhlurrahman-620133412" target="_blank" rel="noreferrer" class="transition hover:text-[var(--text-primary)]">LinkedIn</a>
+        <span aria-hidden="true" class="hidden text-[var(--text-faint)] sm:inline">·</span>
+        <span>MM2100, Cibitung, Bekasi</span>
       </span>
     </div>
   </footer>

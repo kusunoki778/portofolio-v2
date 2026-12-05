@@ -22,8 +22,8 @@ const principles = [
       <div class="mt-10 grid gap-10 pb-16 md:grid-cols-[1.05fr_.95fr] md:gap-16 md:pb-24">
         <p class="text-[1.125rem] leading-9 text-[var(--text-muted)]">
           Saya Muhamad Fadhlurrahman, mahasiswa D4 Rekayasa Perangkat Lunak Politeknik Negeri Indramayu yang berbasis di
-          Bekasi. Saya tertarik pada antarmuka yang jelas dipakai, sistem yang bisa diandalkan, dan pekerjaan di antara ide
-          dan prototipe yang bisa dicoba.
+          Kawasan Industri MM2100, Cibitung, Bekasi. Saya tertarik pada antarmuka yang jelas dipakai, sistem yang bisa
+          diandalkan, dan pekerjaan di antara ide dan prototipe yang bisa dicoba.
         </p>
         <div class="rounded-[1.5rem] border border-[var(--line)] bg-[var(--surface-card)] p-6">
           <p class="font-mono text-[0.75rem] uppercase tracking-[0.16em] text-[var(--text-faint)]">sekarang</p>

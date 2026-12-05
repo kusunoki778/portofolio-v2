@@ -111,9 +111,9 @@ const stats = [
       <div class="mt-8 grid gap-10 pb-16 md:grid-cols-[1.05fr_.95fr] md:items-start md:gap-14 md:pb-24">
         <div v-reveal="160" class="min-w-0">
           <p class="max-w-xl text-[1.0625rem] leading-8 text-[var(--text-muted)]">
-            Saya seorang mahasiswa D4 Rekayasa Perangkat Lunak Politeknik Negeri Indramayu yang berbasis di Bekasi. Saya
-            senang membangun aplikasi web dan mobile, mempelajari teknologi baru, serta membantu cara orang berinteraksi
-            dengan produk digital.
+            Saya seorang mahasiswa D4 Rekayasa Perangkat Lunak Politeknik Negeri Indramayu yang berbasis di Kawasan Industri
+            MM2100, Cibitung, Bekasi. Saya senang membangun aplikasi web dan mobile, mempelajari teknologi baru, serta
+            membantu cara orang berinteraksi dengan produk digital.
           </p>
 
           <p class="mt-5 flex min-w-0 flex-wrap items-center gap-2 font-mono text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
@@ -141,11 +141,7 @@ const stats = [
           <ul class="mt-9 flex min-w-0 flex-wrap items-center gap-x-6 gap-y-2 font-mono text-[0.8125rem] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
             <li class="flex min-w-0 items-center gap-2">
               <span aria-hidden="true" class="size-1.5 shrink-0 rounded-full bg-[var(--line-strong)]" />
-              BERBASIS DI BEKASI, INDONESIA
-            </li>
-            <li class="flex min-w-0 items-center gap-2">
-              <span aria-hidden="true" class="size-1.5 shrink-0 rounded-full bg-[var(--line-strong)]" />
-              BELAJAR LEWAT PROYEK
+              BERBASIS DI MM2100, CIBITUNG, BEKASI
             </li>
             <li class="flex min-w-0 items-center gap-2">
               <span aria-hidden="true" class="size-1.5 shrink-0 rounded-full bg-[var(--line-strong)]" />

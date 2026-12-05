@@ -169,8 +169,8 @@ export const answer = (value) => {
     return experienceReply()
   }
   if (has(text, ['cv', 'resume', 'riwayat hidup'])) return 'CV tersedia di halaman CV dan bisa dibaca langsung atau diunduh.'
-  if (has(text, ['hubungi', 'kontak', 'email', 'github'])) {
-    return `Email: ${profile.email}. GitHub: ${profile.github}. Silakan hubungi lewat email untuk diskusi atau peluang magang.`
+  if (has(text, ['hubungi', 'kontak', 'email', 'github', 'linkedin'])) {
+    return `Email: ${profile.email}. GitHub: ${profile.github}. LinkedIn: ${profile.linkedin}. Silakan hubungi lewat email atau LinkedIn untuk diskusi atau peluang magang.`
   }
 
   if (/^(makasih|terima kasih|thanks|thank you|thx|tq)\b/.test(text)) return 'Sama-sama. Kalau ada yang ingin ditanyakan soal portfolio, silakan.'
