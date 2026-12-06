@@ -77,7 +77,7 @@ const ask = async (value = question.value) => {
       </header>
       <div class="max-h-80 space-y-3 overflow-y-auto p-3" aria-live="polite">
         <div v-for="(message, index) in messages" :key="index" class="flex" :class="message.from === 'user' ? 'justify-end' : 'justify-start'">
-          <p class="max-w-[85%] rounded-xl px-3 py-2 text-sm leading-6" :class="message.from === 'user' ? 'bg-[var(--text-primary)] text-[var(--surface)]' : 'bg-[var(--surface-card)] text-[var(--text-primary)]'">{{ message.text }}</p>
+          <p class="max-w-[85%] whitespace-pre-line rounded-xl px-3 py-2 text-sm leading-6" :class="message.from === 'user' ? 'bg-[var(--text-primary)] text-[var(--surface)]' : 'bg-[var(--surface-card)] text-[var(--text-primary)]'">{{ message.text }}</p>
         </div>
         <p v-if="typing" class="w-fit rounded-xl bg-[var(--surface-card)] px-3 py-2 text-sm tracking-[0.25em] text-[var(--text-muted)]" aria-label="Mufra sedang mengetik">•••</p>
       </div>
