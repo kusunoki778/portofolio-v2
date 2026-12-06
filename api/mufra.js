@@ -148,23 +148,37 @@ export default async function handler(request, response) {
     return
   }
 
-  try {
-    const upstream = await fetch(ENDPOINT, {
+  // Nemotron 3.5 thinks before answering by default and the reasoning trace
+  // eats the whole token budget, leaving message.content empty. Turn it off.
+  const payload = {
+    model: MODEL,
+    messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...messages],
+    temperature: 0.3,
+    top_p: 0.9,
+    max_tokens: 400,
+    stream: false,
+    chat_template_kwargs: { enable_thinking: false },
+  }
+
+  const send = (body) =>
+    fetch(ENDPOINT, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         Authorization: `Bearer ${process.env.NVIDIA_API_KEY}`,
       },
-      body: JSON.stringify({
-        model: MODEL,
-        messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...messages],
-        temperature: 0.3,
-        top_p: 0.9,
-        max_tokens: 300,
-        stream: false,
-      }),
+      body: JSON.stringify(body),
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     })
+
+  try {
+    let upstream = await send(payload)
+
+    // Some gateways reject fields outside their schema. Retry without the
+    // thinking flag instead of failing the chat.
+    if (upstream.status === 422 || upstream.status === 400) {
+      upstream = await send({ ...payload, chat_template_kwargs: undefined })
+    }
 
     if (!upstream.ok) {
       console.error('NVIDIA API error', upstream.status, (await upstream.text()).slice(0, 300))
