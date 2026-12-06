@@ -1,6 +1,6 @@
 <script setup>
-import { nextTick, onMounted, onUnmounted, ref } from 'vue'
-import { answer } from '../data/mufra'
+import { onMounted, onUnmounted, ref } from 'vue'
+import { answer, mufraFallback } from '../data/mufra'
 
 const open = ref(false)
 const question = ref('')
@@ -16,17 +16,55 @@ const closeOnEscape = (event) => {
 onMounted(() => window.addEventListener('keydown', closeOnEscape))
 onUnmounted(() => window.removeEventListener('keydown', closeOnEscape))
 
+const askRemote = async (history) => {
+  const controller = new AbortController()
+  const timer = window.setTimeout(() => controller.abort(), 20000)
+
+  try {
+    const response = await fetch('/api/mufra', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ messages: history }),
+      signal: controller.signal,
+    })
+    if (!response.ok) return null
+
+    const data = await response.json()
+    return typeof data.reply === 'string' && data.reply.trim() ? data.reply.trim() : null
+  } catch {
+    return null
+  } finally {
+    window.clearTimeout(timer)
+  }
+}
+
 const ask = async (value = question.value) => {
   const text = value.trim()
   if (!text || typing.value) return
+
   messages.value.push({ from: 'user', text })
   question.value = ''
   typing.value = true
-  await nextTick()
+
+  const started = Date.now()
+  const local = answer(text)
+  let reply = local
+
+  // Known portfolio questions stay local and exact. Only free-form questions
+  // reach the AI, and any API failure falls back to the local answer.
+  if (local === mufraFallback) {
+    const history = messages.value
+      .slice(-7, -1)
+      .map((message) => ({ role: message.from === 'user' ? 'user' : 'assistant', content: message.text }))
+    history.push({ role: 'user', content: text })
+    reply = (await askRemote(history)) || local
+  }
+
+  const wait = Math.max(0, 320 - (Date.now() - started))
   window.setTimeout(() => {
-    messages.value.push({ from: 'mufra', text: answer(text) })
+    messages.value.push({ from: 'mufra', text: reply })
     typing.value = false
-  }, 650)
+  }, wait)
 }
 </script>
 
